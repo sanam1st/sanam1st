@@ -24,6 +24,7 @@ I'm interested in turning engineering concepts into working systems—especially
 - 🎓 Electronics Engineering — 7th Semester, IOE WRC
 - 🤖 Interested in embedded systems and autonomous robotics
 - 🔧 Working with C/C++, Arduino, and ESP32
+- 🧩 PCB design using KiCad
 - 🌱 Continuously developing practical hardware and software skills
 
 ## Featured Projects
@@ -50,6 +51,7 @@ A robotics project repository containing hardware design resources and materials
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
   <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
+  <img src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white" alt="KiCad" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
@@ -60,7 +62,7 @@ A robotics project repository containing hardware design resources and materials
 - Autonomous and mobile robotics
 - Sensor integration and motor control
 - Wireless communication and indoor positioning
-- PCB design and hardware prototyping
+- PCB design with KiCad and hardware prototyping
 
 ## GitHub Activity
 
