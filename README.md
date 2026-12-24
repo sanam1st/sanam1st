@@ -79,7 +79,7 @@ A robotics project repository containing hardware design resources and materials
 
 <p>
   <a href="https://github.com/sanam1st">GitHub</a> ·
-  <a href="https://instagram.com/sanem_0523">Instagram</a>
+  <a href="https://instagram.com/sanam_0523">Instagram</a>
 </p>
 
 ---
